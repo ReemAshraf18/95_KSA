@@ -1,0 +1,26 @@
+# مشروع: كيمياء العزم — الملك سلمان
+
+## المحتويات
+- train_model.py   # تدريب النموذج
+- app.py           # تطبيق Streamlit للعرض
+- model/           # ملفات النموذج بعد التدريب
+- Chemistry_of_Leadership.xlsx  # ملف البيانات (مقدّم من المستخدم)
+- icons/           # أيقونات العناصر
+
+## التشغيل محليًا (Offline)
+1. فك ضغط `Icons_Elements.zip` إلى مجلد `icons/`.
+2. ثبت المتطلبات:
+   pip install -r requirements.txt
+3. درّب النموذج (أو استخدم النموذج المرفق):
+   python train_model.py
+4. شغل الواجهة:
+   streamlit run app.py
+
+## النشر على HuggingFace Spaces (Streamlit)
+1. أنشئ repo جديد على HuggingFace Spaces (Streamlit).
+2. ارفع الملفات: app.py, requirements.txt, model/ (إن صغير) أو اجعل app.py يحمّل النموذج من HuggingFace Model Hub.
+3. اضغط Deploy.
+
+## ملاحظات
+- تأكد من أن أسماء أعمدة الإكسل متوافقة: Attributes_Elements يجب أن تحتوي على (Attribute, Element, Symbol, Explanation) أو الأسماء العربية المقابلة.
+- يمكن تحسين النموذج بزيادة البيانات (augmentation) واستخدام cross-validation.
